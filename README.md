@@ -34,7 +34,7 @@ Each point of comparison represents a condition observed through two measurement
 
 ## Which segmentation works on difficult fields?
 
-In 2026 I compared Cellpose 3 (cyto3) and Cellpose 4 (CPSAM). The same sparse field makes the difference visible: inspect the faint background objects alongside the dark aggregates, especially in the upper half of the image.
+I compared Cellpose 3 (cyto3) and Cellpose 4 (CPSAM). The same sparse field makes the difference visible: inspect the faint background objects alongside the dark aggregates, especially in the upper half of the image.
 
 | Brightfield input | Cellpose 3 | Cellpose 4 |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ Keeping both tables matters. If the aggregate count falls while total segmented 
 
 The [CellProfiler pipeline](code/aggregate-features.cppipe) is the original 24-module pipeline text extracted from the feature-enhanced project archive. It includes illumination correction, primary and secondary object identification, outline generation, measurement of size, intensity, texture, granularity and neighbors, and spreadsheet export. To inspect it, load the pipeline in CellProfiler, review the input filename rules and output directories, then use Test Mode on a sample field. The module sequence was verified from the archive. The pipeline has yet to be rerun on the historical dataset.
 
-The 2026 work log also preserves the Windows Cellpose invocation. The following single-line transcription replaces the original workstation paths with relative directories. It records the options supplied in that run; their behavior depends on the installed Cellpose version.
+The most recent work log also preserves the Windows Cellpose invocation. The following single-line transcription replaces the original workstation paths with relative directories. It records the options supplied in that run; their behavior depends on the installed Cellpose version.
 
 ```sh
 python -m cellpose --use_gpu --dir input --pretrained_model cpsam --diameter 120 --save_tif --savedir masks --verbose --flow_threshold 0.38 --cellprob_threshold 0.2
