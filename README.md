@@ -22,7 +22,6 @@ Across the pilot, filtering reduced 5,696 candidate objects to 2,723 retained ag
 
 The pilot retained about 48% of the original candidates. That fraction describes the impact of the filter on this dataset. To estimate sensitivity, a reviewer would also need to identify valid aggregates that detection or filtering missed. For example, the matching count of 21 could conceal one missed aggregate and one retained fragment. Reviewing the overlay alongside the count makes that failure visible.
 
-*Record: CellProfiler image reference pilot, May 2025, pp. 1, 3–4.*
 
 ## When does an image-derived diameter change the conclusion?
 
