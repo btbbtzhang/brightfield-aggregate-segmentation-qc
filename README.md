@@ -25,13 +25,12 @@ The pilot retained about 48% of the original candidates. That fraction describes
 
 ## When does an image-derived diameter change the conclusion?
 
-In a separate 2025 experiment, I compared image-derived sizing with Multisizer measurements across seeding densities. The instrument showed a clearer increase in diameter with density. The image-derived mean changed less and the measurements became more variable at high density. That discrepancy raises a practical question: how much does the boundary assigned to each touching object affect the reported size distribution?
+In a separate experiment, I compared image-derived sizing with Multisizer measurements across seeding densities. The instrument showed a clearer increase in diameter with density. The image-derived mean changed less and the measurements became more variable at high density. That discrepancy raises a practical question: how much does the boundary assigned to each touching object affect the reported size distribution?
 
 ![Summary from the image and instrument measurement comparison](figures/measurement-comparison.png)
 
 Each point of comparison represents a condition observed through two measurement methods. The experiment did not follow the same individual object through both instruments. Crowding and debris were plausible contributors to the discrepancy. To test that explanation, I would inspect boundaries in high-density fields and check whether correcting merges or removing fragments changes the image-derived distribution.
 
-*Record: aggregate sizing by imaging and Multisizer, March 2025, pp. 11–12.*
 
 ## Which segmentation works on difficult fields?
 
@@ -60,7 +59,6 @@ The recorded Python workflow reads a two-dimensional integer-labelled TIFF. Zero
 
 Keeping both tables matters. If the aggregate count falls while total segmented area stays similar, a reviewer can return to the field and check for merged instances. The same pattern could also arise in a field with genuinely larger aggregates, so the overlay remains part of the interpretation. Physical sizing additionally requires the pixel calibration for the acquisition.
 
-*Record: image analysis work log, March–April 2026, pp. 97–103.*
 
 ## Recovered pipeline and measurement code
 
