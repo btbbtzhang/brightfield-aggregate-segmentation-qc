@@ -2,7 +2,7 @@
 
 How many intact aggregates are present in a field, and how large are they? A segmentation mask determines both answers. If two touching aggregates receive one label, the count drops and the measured area of that object increases. If debris receives its own label, the count rises and small objects enter the size distribution.
 
-This case study follows my work at Myo Palate across three experiments. I used CellProfiler to extract object-level measurements, investigated a discrepancy between image and instrument sizing, and later selected Cellpose 4 for segmentation of challenging brightfield fields. The endpoint was a measurement table that I could trace back to the objects in an image.
+This case study follows my previous work across three experiments. I used CellProfiler to extract object-level measurements, investigated a discrepancy between image and instrument sizing, and later selected Cellpose 4 for segmentation of challenging brightfield fields. The endpoint was a measurement table that I could trace back to the objects in an image.
 
 | Experiment | Comparison | Decision it informed |
 | --- | --- | --- |
